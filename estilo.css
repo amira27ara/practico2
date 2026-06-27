@@ -1,0 +1,33 @@
+.contenedor{
+    width: 500px;
+    height: auto;
+    background-color: aliceblue;
+    margin: 30px;
+    border: 2px solid black;
+}
+.bloque{
+    width: 90%;
+    height: 50px;
+    background-color: blue;
+    margin: 10px;
+    border: 2px solid black;
+}
+.linea1{
+    width: 200px;
+    height: 30px;
+    background-color: blueviolet;
+    margin: 6px;
+    border: 2px solid black;
+    display: inline-block;
+}
+.linea2{
+    width: 200px;
+    height: 30px;
+    background-color: blueviolet;
+    margin: 6px;
+    border: 2px solid black;
+    position: relative;
+    float: right;
+    display: flex;
+    gap:15px;
+}
